@@ -1,0 +1,5 @@
+{
+  "name": "Austin Data Explorer",
+  "description": "An application to search and browse datasets from the Austin Open Data Portal, enriched with instant AI-powered analytics and insights from Gemini.",
+  "requestFramePermissions": []
+}
